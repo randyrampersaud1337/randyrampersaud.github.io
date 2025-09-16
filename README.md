@@ -6,10 +6,10 @@ This website would be designed to track calories and teach people how to perform
 
 A website that can be used on your computer/mobile phone
 
-#Usage
+# Usage
 
 To use this project, you would visit our website and be able to learn different exercises and input your calories for that day, and track them 
 
-Authors
+# Authors
 
 Randy Rampersaud, Ramses Osafo
