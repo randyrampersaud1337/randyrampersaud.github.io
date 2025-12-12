@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Double R Fitness - Calorie Tracker</title>
+    <link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+    <!-- ===== HEADER FROM TASK 4 ===== -->
+    <header id="site-header">
+        <div id="topbar">
+            <a id="logo" href="index.html">
+                <img id="logo-img" src="assets/images/Double_R.png" alt="Double R Fitness logo">
+                <span>Double R Fitness</span>
+            </a>
+        </div>
+
+        <nav id="main-nav">
+            <a class="nav-link" href="index.html">All</a>
+            <a class="nav-link" href="workout-schedule.html">Workout Planner</a>
+            <a class="nav-link" href="bmi.html">BMI Calculator</a>
+            <a class="nav-link" href="cal-tracker.html">Calorie Tracker</a>
+            <a class="nav-link" href="exercise-catalog.html">Exercise List</a>
+            <a class="nav-link" href="contact.html">About</a>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT: CALORIE TRACKER ===== -->
+    <main id="content">
+        <section class="box">
+            <h1>Calorie Tracker</h1>
+
+            <!-- Daily Totals Summary -->
+            <div class="totals-summary">
+                <div class="total-item">
+                    <span class="total-label">Total Calories</span>
+                    <span class="total-value" id="total-calories">0</span>
+                </div>
+                <div class="total-item">
+                    <span class="total-label">Protein</span>
+                    <span class="total-value" id="total-protein">0g</span>
+                </div>
+                <div class="total-item">
+                    <span class="total-label">Carbs</span>
+                    <span class="total-value" id="total-carbs">0g</span>
+                </div>
+                <div class="total-item">
+                    <span class="total-label">Fat</span>
+                    <span class="total-value" id="total-fat">0g</span>
+                </div>
+            </div>
+
+            <!-- Add Food Form -->
+            <h2>Add Food</h2>
+            <form id="food-form">
+                <div class="row">
+                    <label>
+                        Search Food
+                        <input type="text" id="food-search" placeholder="Search for food..." autocomplete="off">
+                        <div id="food-suggestions" class="suggestions"></div>
+                    </label>
+
+                    <label>
+                        Quantity
+                        <input type="number" id="food-quantity" step="0.1" min="0.1" value="1" placeholder="1" required>
+                    </label>
+
+                    <label>
+                        Category Filter
+                        <select id="category-filter">
+                            <option value="">All Categories</option>
+                            <option value="Meals">Meals</option>
+                            <option value="Fruits">Fruits</option>
+                            <option value="Vegetables">Vegetables</option>
+                            <option value="Grains">Grains</option>
+                            <option value="Protein">Protein</option>
+                            <option value="Dairy">Dairy</option>
+                            <option value="Nuts & Seeds">Nuts & Seeds</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div class="buttons">
+                    <button type="submit">Add Food</button>
+                    <button type="button" id="clear-foods">Clear All</button>
+                </div>
+            </form>
+
+            <!-- Selected Food Preview -->
+            <div id="selected-food-preview" class="food-preview" style="display: none;">
+                <h3>Selected: <span id="selected-food-name"></span></h3>
+                <p><span id="selected-food-calories"></span> calories per <span id="selected-food-unit"></span></p>
+            </div>
+
+            <!-- Food Log -->
+            <h2>Today's Food Log</h2>
+            <div id="food-log-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Food</th>
+                            <th>Quantity</th>
+                            <th>Calories</th>
+                            <th>Protein</th>
+                            <th>Carbs</th>
+                            <th>Fat</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="food-log-tbody">
+                        <tr id="empty-log">
+                            <td colspan="7" style="text-align: center; color: #999; padding: 20px;">
+                                No foods added yet. Start by searching and adding foods above.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER FROM TASK 4 ===== -->
+    <footer id="site-footer">
+        <div id="footer-content">
+            <p>&copy; 2024 Double R Fitness. All rights reserved.</p>
+            <nav id="footer-nav">
+                <a class="footer-link" href="contact.html">About Us</a>
+                <a class="footer-link" href="#">Privacy Policy</a>
+                <a class="footer-link" href="#">Terms of Service</a>
+            </nav>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script type="module" src="assets/js/calorieTracker.js"></script>
+    <script src="assets/js/navigation.js"></script>
+</body>
+</html>
